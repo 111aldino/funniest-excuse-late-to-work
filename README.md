@@ -15,3 +15,5 @@ python3 main.py
 cat /output/entry.txt   # or ./output/entry.txt when /output is not writable
 ```
 Deterministic: repeated runs produce byte-identical output.
+
+Submission ID: `01a28163-be21-7785-8212-c06f1eef90dc` (stage checked, blind round 1/3).
